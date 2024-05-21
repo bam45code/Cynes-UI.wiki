@@ -8,5 +8,3 @@ Welcome to the NES Emulator GUI Wiki! This project is a graphical interface for 
 - [Usage](./Usage)
 - [Features](./Features)
 - [Controls](./Controls)
-- [Contributing](./Contributing)
-- [License](./License)
